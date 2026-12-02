@@ -1,0 +1,41 @@
+kind,run_id,session,path,sha256,group,configuration,pupil_mm
+gaze,powieka_sz_1,2024-02-16,raw/gaze/2024-02-16/powieka_sz_1_all_gaze.csv,7f0e8926118913f4d55dca80c9aa5d3a09c6148c3d92cd106cb49c700dd82f71,baseline,"wide-open lid, 5 mm pupil",5
+gaze,powieka_sz_2,2024-02-16,raw/gaze/2024-02-16/powieka_sz_2_all_gaze.csv,33ed6774fcc744ae86d065faecf553075af6fb51db4bda609e7b32a1a05630f7,baseline,"wide-open lid, 5 mm pupil",5
+gaze,powieka_sz_3,2024-02-16,raw/gaze/2024-02-16/powieka_sz_3_all_gaze.csv,4f0a155609c8851ef07c522c03ed2d58859edba12ff03c491feb7e686156bd0d,baseline,"wide-open lid, 5 mm pupil",5
+gaze,powieka_norm_1,2024-02-16,raw/gaze/2024-02-16/powieka_norm_1_all_gaze.csv,da1d627a5cb5f6da39c3c9a8e184605ae60372bd3578bd10f1ca1adb80386a87,baseline,"normal lid, 5 mm pupil",5
+gaze,powieka_norm_2,2024-02-16,raw/gaze/2024-02-16/powieka_norm_2_all_gaze.csv,e31a576e2bcf0bf1325fc63e651775eb5d784ad8c97d8d53e442184bcdb001dc,baseline,"normal lid, 5 mm pupil",5
+gaze,powieka_norm_3,2024-02-16,raw/gaze/2024-02-16/powieka_norm_3_all_gaze.csv,b09d2c21c6976a73c5aa43841f04db292d966a56b5a49143f4dfca6c7ef03c2b,baseline,"normal lid, 5 mm pupil",5
+gaze,powieka_opadajaca_1,2024-02-16,raw/gaze/2024-02-16/powieka_opadajaca_1_all_gaze.csv,7c00502c9f7e98ffb26ea4cfded9af2e1c5448101578de92b653e0c79e1faa4f,drooping eyelid,"drooping lid, 5 mm pupil",5
+gaze,powieka_opadajaca_2,2024-02-16,raw/gaze/2024-02-16/powieka_opadajaca_2_all_gaze.csv,511c054d95fefdd4d7aaf6580a349de1ea9002cbe6e7430b91a822806a8f14f6,drooping eyelid,"drooping lid, 5 mm pupil",5
+gaze,rzesy_norm_1,2024-02-16,raw/gaze/2024-02-16/rzesy_norm_1_all_gaze.csv,55848ea072dcb2cc45c5a464ebfa827b07022110411c6e9e422db86cd06fb898,baseline,"normal lid + normal lashes, 5 mm pupil",5
+gaze,rzesy_norm_2,2024-02-16,raw/gaze/2024-02-16/rzesy_norm_2_all_gaze.csv,9e40f63831800235293135ef5013a9ec891934b15c4d123a97e750bf3d134286,baseline,"normal lid + normal lashes, 5 mm pupil",5
+gaze,rzesy_norm_3,2024-02-16,raw/gaze/2024-02-16/rzesy_norm_3_all_gaze.csv,8dbf5cc6f3c20e642f493f4877d0378eea015f8c83fd5318857a8b10b5a5848b,baseline,"normal lid + normal lashes, 5 mm pupil",5
+gaze,rzesy_dlugie_1,2024-02-16,raw/gaze/2024-02-16/rzesy_dlugie_1_all_gaze.csv,28d706e169a7b66977c274595e41f7c34b54bf419816c68d2accff6118f19822,baseline,"normal lid + long lashes, 5 mm pupil",5
+gaze,rzesy_dugie_2,2024-02-16,raw/gaze/2024-02-16/rzesy_dugie_2_all_gaze.csv,7eaa79d05bee335d78b3119c5e352498c4cec3f3cddf42eecb4a0f8c53b8e579,baseline,"normal lid + long lashes, 5 mm pupil",5
+gaze,rzesy_dlugie_3,2024-02-16,raw/gaze/2024-02-16/rzesy_dlugie_3_all_gaze.csv,3f14632c3a4bb41eec483f8999a0b742252aaf9c6ace4cd4c360a131cd64def5,baseline,"normal lid + long lashes, 5 mm pupil",5
+gaze,bez_powieki,2024-02-16,raw/gaze/2024-02-16/bez_powieki_all_gaze.csv,37fd20ae38f10c1512f2b1bd9fca21229bd04374a9f7e9666175c60d48d6a4b6,baseline,"bare eye, 5 mm pupil",5
+gaze,XL_pupil_bez_powieki1,2024-02-20,raw/gaze/2024-02-20/XL_pupil_bez_powieki1_all_gaze.csv,38c1b6fce45b13ee46bc44a2e4beaadc527d18ecdaf49909d5557880328b7276,baseline,"bare eye, 7 mm pupil",7
+gaze,XL_pupil_bez_powieki2,2024-02-20,raw/gaze/2024-02-20/XL_pupil_bez_powieki2_all_gaze.csv,72dfbfffe6d633d3795eb35f2b776960d564b6785b306f0a01d3250c3d5a2d3b,baseline,"bare eye, 7 mm pupil",7
+gaze,XL_pupil_bez_powieki3,2024-02-20,raw/gaze/2024-02-20/XL_pupil_bez_powieki3_all_gaze.csv,530ca9e1fd655fb9d6cf460a9e431b18a606cead40dd05d6bd00ba2c9efd073e,baseline,"bare eye, 7 mm pupil",7
+gaze,XL_pupil_powieka_norm_1,2024-02-20,raw/gaze/2024-02-20/XL_pupil_powieka_norm_1_all_gaze.csv,3673f37a0e30544cb25c1efb595088a22aaba828aa594f5182c969c02059199d,baseline,"normal lid, 7 mm pupil",7
+gaze,XL_pupil_powieka_norm_2,2024-02-20,raw/gaze/2024-02-20/XL_pupil_powieka_norm_2_all_gaze.csv,7a5b2a09180bfe744be9f34991a2bcfe609f3ae2c81da1700f9dc9ce6d57fc87,baseline,"normal lid, 7 mm pupil",7
+gaze,XL_pupil_powieka_norm_3,2024-02-20,raw/gaze/2024-02-20/XL_pupil_powieka_norm_3_all_gaze.csv,6fa20fd9fe78e3d2c056c14d8668b67f7df12f68350a9c1a5b0c8fe3f51d08fc,baseline,"normal lid, 7 mm pupil",7
+gaze,2_conf_02_calib_rz_brak_01,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_rz_brak_01_all_gaze.csv,dfed1a7e4bdedbae32e0fcea0225d24e8746c6ce02acf62b966543ba372961e8,baseline,"lid without lashes, 5 mm pupil",5
+gaze,2_conf_02_calib_rz_brak_02,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_rz_brak_02_all_gaze.csv,c4408ca3c1c4cceb072a513d43910bc9b7ea39be08ac4925b9a1f0cfedd29c1b,baseline,"lid without lashes, 5 mm pupil",5
+gaze,2_conf_02_calib_rz_norm_01,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_rz_norm_01_all_gaze.csv,e94bba05b922971973708c5a751ce6c6cece1f046308ef786f2a29353e2aa868,baseline,"lid + normal lashes, 5 mm pupil",5
+gaze,2_conf_02_calib_rz_norm02,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_rz_norm02_all_gaze.csv,17d0764402bc0d6d170e059e2b3d54403284fc8e6a4cb48a5fc61d8cfd381dd8,baseline,"lid + normal lashes, 5 mm pupil",5
+gaze,2_conf_02_calib_rz_XL_01,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_rz_XL_01_all_gaze.csv,63ac1c7ba0716717a9f386241e902e6d32d7d650671f4c1c339be4f23de07b06,baseline,"lid + XL lashes, 5 mm pupil",5
+gaze,2_conf_02_calib_rz_XL_02,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_rz_XL_02_all_gaze.csv,1c785482fd1ce9650b23af243510746e49d2ce234f1d5c28c591a13e56ae755a,baseline,"lid + XL lashes, 5 mm pupil",5
+gaze,2_conf_02_calib_pow_opad_01,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_pow_opad_01_all_gaze.csv,76d8bd8886a6e82854c734657da0d73fdcbd69cb5335ddefe5b6f06c5fede22a,drooping eyelid,"drooping lid, 5 mm pupil",5
+gaze,2_conf_02_calib_pow_szer_01,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_pow_szer_01_all_gaze.csv,10f2477b00835d43beedeb04492035947a57a3606dd363d9a50e9384316896e5,baseline,"wide-open lid, 5 mm pupil",5
+gaze,2_conf_02_calib_pow_szer_02,2024-02-28,raw/gaze/2024-02-28/2_conf_02_calib_pow_szer_02_all_gaze.csv,9f3aca48772f533496584ee5e64a08428f27b1c9f7c504585c4e5147743e13be,baseline,"wide-open lid, 5 mm pupil",5
+gaze,2_config_03_calib_PowNorm7mm01,2024-04-03,raw/gaze/2024-04-03/2_config_03_calib_PowNorm7mm01_all_gaze.csv,a0181b9f68fa3dc86e55b00631caccad93a498914e2838c74585254c8eef22b5,baseline,"normal lid, 7 mm pupil",7
+gaze,2_config_03_calib_PowNorm7mm02,2024-04-03,raw/gaze/2024-04-03/2_config_03_calib_PowNorm7mm02_all_gaze.csv,4eb4f3ca015fc2de7a456bb17b3d00abe6df625f88797ee0c87fbda86636b335,baseline,"normal lid, 7 mm pupil",7
+gaze,2_config_03_calib_PowNorm7mm03,2024-04-03,raw/gaze/2024-04-03/2_config_03_calib_PowNorm7mm03_all_gaze.csv,e68cb63271b698c1292d35b45fe83d130501319fd699b43802378bf4a621ccad,baseline,"normal lid, 7 mm pupil",7
+gaze,2_config_03_calib_OEMI_orig,2024-04-03,raw/gaze/2024-04-03/2_config_03_calib_OEMI_orig_all_gaze.csv,3a009a72c9940315c2de70ee6f0b70202ce1ed13c0817db490369a3a7b49f273,negative control,original retina + water,7
+gaze,2_conf_03_calib_3mm,2024-04-03,raw/gaze/2024-04-03/2_conf_03_calib_3mm_all_gaze.csv,278240f2e8830c41c819c79cfd704c4e08072473c396e1b76d27b0de88d91527,negative control,3 mm pupil,3
+gaze,2_config_03_calib_OEMI gliceryna,2024-04-03,raw/gaze/2024-04-03/2_config_03_calib_OEMI gliceryna_all_gaze.csv,c3c9cb13ce43ff4c775cb0b45b465421686c10d9065ce1efdec365a1639fe9a8,negative control,original retina + glycerine,7
+video,bez_powieki,2024-02-16,raw/video/0015-face.avi,0fd1e54b970b03dd9a0f5dafa95a28f6f93c096afb54d52d0a31c92f23d17183,baseline,"bare eye, 5 mm pupil",5
+video,powieka_norm_1,2024-02-16,raw/video/0003-face.avi,4741df3e4b62cda1e4703838ba5a0942eaadbbd9760a47622aaf583ee7e267be,baseline,"normal lid, 5 mm pupil",5
+video,rzesy_dlugie_1,2024-02-16,raw/video/0012-face.avi,93bf17eb87bb7aeb68b6681eb2142026e82dc07fc3470074e0bb0e40807170cf,baseline,"normal lid + long lashes, 5 mm pupil",5
+video,powieka_opadajaca_1,2024-02-16,raw/video/0006-face.avi,fc50805c11972b4a469f0f40b93c4a031bd50c85081498bf0535ae39e439176c,drooping eyelid,"drooping lid, 5 mm pupil",5

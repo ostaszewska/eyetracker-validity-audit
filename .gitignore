@@ -1,0 +1,5 @@
+# outputs, recomputed by run_all.py (figures/ is kept)
+results/
+
+__pycache__/
+.venv/
